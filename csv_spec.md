@@ -88,32 +88,35 @@ The code must match some known fragment in the specified library, otherwise the 
 This value must be empty for apo crystals.
 
 ## crystallizationMethod
-The crystalization method used.
-This can be any string. / Must be 'XXX', 'YYY', 'ZZZ' (???)
+The crystallization method used.
+This must be valid PDB strings.
+TODO: what are these strings?
 
 ## crystallizationPH
 The crystalization pH value.
 This must be a valid decimal number.
 
 ## crystallizationTemperature
-The crystalizaion temperature in kelvin degrees(?).
+The crystalizaion temperature in kelvin degrees.
 This must be a valid decimal number.
 
 ## crystallizationCondition
-?????
-This can be any string. / Must be 'XXX', 'YYY', 'ZZZ' (???)
+Crystallization conditions.
+This can be any string.
 
 ## compoundConcentration
-????
+Compound concentration during crystallization in mini-molar.
+Must be a valid decimal number.
 
 ## solvent
-Solvent used during crystalization(?)
-Can be any string/Must be 'DMS'/'EDO' (?)
+Solvent used during crystallization.
+Must be one of the following strings: `DMS`, `EDO`.
 
 ## solventConcentration
-????
-This must be a valid decimal number???
+Solvent concentration during crystallization in percent.
+This must be a valid decimal number.
 
 ## soakTime
-???? in seconds/minutes/picoseconds/fortnights?
+The time crystal have been soaked in the fragment solution.
+The time in expressed in seconds.
 This must be a valid decimal number.
