@@ -105,7 +105,7 @@ Crystallization conditions.
 This can be any string.
 
 ## compoundConcentration
-Compound concentration during crystallization in mini-molar.
+Compound concentration during crystallization in millimolar.
 Must be a valid decimal number.
 
 ## solvent
