@@ -118,5 +118,5 @@ This must be a valid decimal number.
 
 ## soakTime
 The time crystal have been soaked in the fragment solution.
-The time in expressed in seconds.
+The time is expressed in seconds.
 This must be a valid decimal number.
