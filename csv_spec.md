@@ -110,7 +110,7 @@ Must be a valid decimal number.
 
 ## solvent
 Solvent used during crystallization.
-Must be one of the following strings: `DMS`, `EDO`.
+This can be any string.
 
 ## solventConcentration
 Solvent concentration during crystallization in percent.
@@ -120,3 +120,7 @@ This must be a valid decimal number.
 The time crystal have been soaked in the fragment solution.
 The time is expressed in seconds.
 This must be a valid decimal number.
+
+## soakCondition
+The conditions while crystal have been soaked in the fragment solution.
+This can be any string.
