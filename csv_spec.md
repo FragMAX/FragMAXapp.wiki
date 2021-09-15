@@ -130,10 +130,12 @@ Must be a valid decimal number.
 ## solvent
 Solvent used during crystallization.
 This can be any string.
+For cases where no solvent was used, this must be an empty string.
 
 ## solventConcentration
 Solvent concentration during crystallization in percent.
 This must be a valid decimal number.
+For cases where no solvent was used, this must be an empty string.
 
 ## soakTime
 The time crystal have been soaked in the fragment solution.
