@@ -23,19 +23,16 @@ Apo crystal - crystal without any fragment
 
 Below is an example of a valid CSV file.
 
-    crystalID,fragmentLibrary,fragmentCode,crystallizationMethod,crystallizationPH,crystallizationTemperature,crystallizationCondition,compoundConcentration,solvent,solventConcentration,soakTime
-    X0001,,,magic,7.4,86.3,cloudy,0.42,DMS,5.4,128
-    X0002,,,magic,7.4,86.3,cloudy,0.42,EDO,5.4,128
-    X0003,AcmeFrags,AF014,magic,7.4,86.3,cloudy,0.42,DMS,5.4,128
-    X0004,MordorLib,MDL023,magic,7.4,86.3,cloudy,0.42,EDO,5.4,128
+    crystalID,fragmentLibrary,fragmentCode,crystallizationMethod,crystallizationPH,crystallizationTemperature,crystallizationCondition,compoundConcentration,solvent,solventConcentration,soakTime,soakCondition
+    X0001,,,magic,7.4,86.3,cloudy,0.42,DMS,5.4,,
+    X0002,,,magic,7.4,86.3,cloudy,0.42,EDO,5.4,,
+    X0003,AcmeFrags,AF014,magic,7.4,86.3,cloudy,0.42,DMS,5.4,12h,salty
+    X0004,MordorLib,MDL023,magic,7.4,86.3,cloudy,0.42,EDO,5.4,30s,salty
 
 The above CSV defines a project with 4 crystals.
 The `X0001` and `X0002` crystals will be treated as apo crystals.
 The `X0003` crystal have `AF014` fragment from `AcmeFrags` fragment library.
 The `X0003` crystal have `MDL023` fragment from `MordorLib` fragment library.
-
-
-
 
 # CSV format
 
@@ -43,6 +40,27 @@ The `X0003` crystal have `MDL023` fragment from `MordorLib` fragment library.
 * columns may be listed in any order
 * must use `,` as cell delimiter
 * must use `.` as decimal number separator
+
+## Time Duration
+
+Time duration is specified using seconds, minutes or hours.
+
+The format is `<N><unit>`. Where `<N>` is as an integer and `<unit>` is the time unit used.
+
+Valid `<unit>` strings are:
+
+* `h` (hours)
+* `m` (minutes)
+* `s` (seconds)
+
+Below are examples of valid time duration expressions:
+
+* `24s` (24 seconds)
+* `45m` (45 minutes)
+* `12h` (12 hours)
+
+Note that decimal expression are not allowed for time duration.
+If you need to specify for example _half an hour_, use `30m` expression.
 
 # All Supported Columns
 
@@ -57,13 +75,14 @@ The `X0003` crystal have `MDL023` fragment from `MordorLib` fragment library.
 * solvent
 * solventConcentration
 * soakTime
+* soakCondition
 
 **boldColumn** is a required column
 
 ## Required and Optional columns
 
 **crystalID**, **fragmentLibrary** and **fragmentCode** columns are required, and must be present in the CSV file.
-If any of required columns are omitted, the FragMAXapp will no accept the CSV file.
+If any of required columns are omitted, the FragMAXapp will not accept the CSV file.
 
 All other columns are optional.
 If omitted, the FragMAXapp will treat the value as `unknown`.
@@ -118,8 +137,7 @@ This must be a valid decimal number.
 
 ## soakTime
 The time crystal have been soaked in the fragment solution.
-The time is expressed in seconds.
-This must be a valid decimal number.
+This must be a valid [time duration](#time-duration) expression.
 
 ## soakCondition
 The conditions while crystal have been soaked in the fragment solution.
