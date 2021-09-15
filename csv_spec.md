@@ -24,10 +24,10 @@ Apo crystal - crystal without any fragment
 Below is an example of a valid CSV file.
 
     crystalID,fragmentLibrary,fragmentCode,crystallizationMethod,crystallizationPH,crystallizationTemperature,crystallizationCondition,compoundConcentration,solvent,solventConcentration,soakTime,soakCondition
-    X0001,,,magic,7.4,86.3,cloudy,0.42,DMS,5.4,,
-    X0002,,,magic,7.4,86.3,cloudy,0.42,EDO,5.4,,
-    X0003,AcmeFrags,AF014,magic,7.4,86.3,cloudy,0.42,DMS,5.4,12h,salty
-    X0004,MordorLib,MDL023,magic,7.4,86.3,cloudy,0.42,EDO,5.4,30s,salty
+    X0001,,,"VAPOR DIFFUSION, SITTING DROP",7.4,86.3,cloudy,0.42,DMS,5.4,,
+    X0002,,,"VAPOR DIFFUSION, SITTING DROP",7.4,86.3,cloudy,0.42,EDO,5.4,,
+    X0003,AcmeFrags,AF014,"VAPOR DIFFUSION, HANGING DROP",7.4,86.3,cloudy,0.42,DMS,5.4,12h,salty
+    X0004,MordorLib,MDL023,"VAPOR DIFFUSION, HANGING DROP",7.4,86.3,cloudy,0.42,EDO,5.4,30s,salty
 
 The above CSV defines a project with 4 crystals.
 The `X0001` and `X0002` crystals will be treated as apo crystals.
@@ -108,8 +108,15 @@ This value must be empty for apo crystals.
 
 ## crystallizationMethod
 The crystallization method used.
-This must be valid PDB strings.
-TODO: what are these strings?
+Must be one of the following strings:
+
+* `VAPOR DIFFUSION, SITTING DROP`
+* `VAPOR DIFFUSION, HANGING DROP`
+* `BATCH MODE`
+* `LIPIDIC CUBIC PHASE`
+* `MICROBATCH`
+* `MICROFLUIDIC`
+
 
 ## crystallizationPH
 The crystalization pH value.
