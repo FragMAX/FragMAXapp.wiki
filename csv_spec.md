@@ -68,7 +68,6 @@ If you need to specify for example _half an hour_, use `30m` expression.
 * **fragmentLibrary**
 * **fragmentCode**
 * crystallizationMethod
-* crystallizationPH
 * crystallizationTemperature
 * crystallizationCondition
 * compoundConcentration
@@ -117,10 +116,6 @@ Must be one of the following strings:
 * `MICROBATCH`
 * `MICROFLUIDIC`
 
-
-## crystallizationPH
-The crystalization pH value.
-This must be a valid decimal number.
 
 ## crystallizationTemperature
 The crystalizaion temperature in kelvin degrees.
