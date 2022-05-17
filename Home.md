@@ -1,4 +1,4 @@
-# [Crystals CSV file](csv_spec)
+# [Crystals CSV](csv_spec)
 # [Fragments CSV](fraglib_spec)
 # [F2XEntry Fragment Library](f2xentry_fraglib)
 # [F2XUniversal Fragment Library](f2xuniversal_fraglib)
