@@ -22,7 +22,7 @@ However, the columns order is not important.
 
 The `fragmentCode` column should contain the fragment code.
 The code can be any string.
-This is the fragment code that will be used when specifying fragment in the Crystals CSV file.
+This is the fragment code that will be used when specifying fragment in the [Crystals CSV](../csv_spec) file.
 
 The `SMILES` column must contain the SMILES specification of the fragment.
 This is the SMILES that will be used by FragMAXapp when analysing data.
