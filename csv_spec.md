@@ -23,7 +23,7 @@ Apo crystal - crystal without any fragment
 
 Below is an example of a valid CSV file.
 
-    crystalID,fragmentLibrary,fragmentCode,crystallizationMethod,crystallizationPH,crystallizationTemperature,crystallizationCondition,compoundConcentration,solvent,solventConcentration,soakTime,soakCondition
+    sampleID,fragmentLibrary,fragmentCode,crystallizationMethod,crystallizationPH,crystallizationTemperature,crystallizationCondition,compoundConcentration,solvent,solventConcentration,soakTime,soakCondition
     X0001,,,"VAPOR DIFFUSION, SITTING DROP",7.4,86.3,cloudy,0.42,DMS,5.4,,
     X0002,,,"VAPOR DIFFUSION, SITTING DROP",7.4,86.3,cloudy,0.42,EDO,5.4,,
     X0003,AcmeFrags,AF014,"VAPOR DIFFUSION, HANGING DROP",7.4,86.3,cloudy,0.42,DMS,5.4,12h,salty
@@ -64,7 +64,7 @@ If you need to specify for example _half an hour_, use `30m` expression.
 
 # All Supported Columns
 
-* **crystalID**
+* **sampleID**
 * **fragmentLibrary**
 * **fragmentCode**
 * crystallizationMethod
@@ -80,7 +80,7 @@ If you need to specify for example _half an hour_, use `30m` expression.
 
 ## Required and Optional columns
 
-**crystalID**, **fragmentLibrary** and **fragmentCode** columns are required, and must be present in the CSV file.
+**sampleID**, **fragmentLibrary** and **fragmentCode** columns are required, and must be present in the CSV file.
 If any of required columns are omitted, the FragMAXapp will not accept the CSV file.
 
 All other columns are optional.
@@ -89,7 +89,7 @@ If omitted, the FragMAXapp will treat the value as `unknown`.
 
 # Columns Specification
 
-## crystalID
+## sampleID
 A unique ID for a crystal.
 The ID can be any combination of letters and numbers.
 The ID will be used to construct file paths to crystal's dataset files.
